@@ -1,0 +1,77 @@
+{
+  "project_info": {
+    "project_number": "502000428859",
+    "firebase_url": "https://aarogyam-66aa0-default-rtdb.firebaseio.com",
+    "project_id": "aarogyam-66aa0",
+    "storage_bucket": "aarogyam-66aa0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:502000428859:android:1adffeb8ab5f7e357a791e",
+        "android_client_info": {
+          "package_name": "com.ai.aarogyam"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "502000428859-koblmh73g9k89bge08rbbdsihoecmfuf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANI7Xder_K8KO3WaTS-tH8kGdH6fy4c1Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "502000428859-koblmh73g9k89bge08rbbdsihoecmfuf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:502000428859:android:92eaac8fa80ba9007a791e",
+        "android_client_info": {
+          "package_name": "com.example.aarogyam"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "502000428859-12p290883h4cf4ophknuoop0p2gvfptf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.aarogyam",
+            "certificate_hash": "356dc291710ac49bdfcb32cd7b8f54d7cafbc57d"
+          }
+        },
+        {
+          "client_id": "502000428859-koblmh73g9k89bge08rbbdsihoecmfuf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANI7Xder_K8KO3WaTS-tH8kGdH6fy4c1Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "502000428859-koblmh73g9k89bge08rbbdsihoecmfuf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
